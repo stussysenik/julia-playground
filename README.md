@@ -1,12 +1,24 @@
-<div align="center">
+# julia-playground
 
-# Julia Playground
+a simple playground for julia
 
 ![Julia](https://img.shields.io/badge/Julia-9558B2?style=flat-square&logo=julia&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Active-green?style=flat-square)
 
-</div>
+## About
+
+📚 **Learning / Exploration** built with Julia.
+
+<!-- 
+  Add a demo GIF here:
+  ![Demo](demo.gif)
+-->
+
+## Run
+
+```bash
+julia --project=. src/main.jl
+```
 
 ---
 
-A Julia learning playground with experiments and exercises.
+*Built by [@stussysenik](https://github.com/stussysenik)*
